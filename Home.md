@@ -13,10 +13,10 @@ Welcome to the nonebot-adapter-minecraft wiki!
   - 支持 `WebSocket` 完整能力
   - 支持 `Rcon`
 - Forge
-  - 仅支持 `WebSocket` 纯文本消息，颜色等修饰无效，且仅支持 `send_msg` 接口
+  - 支持 `WebSocket` 消息能力，且`Bot`仅支持 `send_msg` 接口
   - 支持 `Rcon`
 - Fabric
-  - 仅支持 `WebSocket` 纯文本消息，颜色等修饰无效，且仅支持 `send_msg` 接口
+  - 支持 `WebSocket` 消息能力，且`Bot`仅支持 `send_msg` 接口
   - 支持 `Rcon`
 
 
