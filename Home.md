@@ -3,7 +3,7 @@ Welcome to the nonebot-adapter-minecraft wiki!
 # 使用该适配器需要的某些前置能力
 
 - 有能力查阅各服务端文档
-- 使用过Rcon
+- 使用过 `Rcon`
 
 # 各端能力
 
